@@ -259,6 +259,13 @@ export function getEditorTools(
 							window.innerWidth < 640 ? '15rem' : '30rem'
 						};" frameborder="0" allowfullscreen></iframe>`,
 					},
+					
+					peertube: {
+					  regex: /^https:\/\/tv\.devdive\.tech\/(?:videos\/watch|w)\/([A-Za-z0-9_-]+)\/?(?:[?#].*)?$/,
+					  embedUrl: 'https://tv.devdive.tech/videos/embed/<%= remote_id %>',
+					  html: `<iframe ${frameTitle(__('My player'))} style="width:100%; aspect-ratio:16/9;" frameborder="0" allowfullscreen sandbox="allow-same-origin allow-scripts allow-popups allow-forms"></iframe>`,
+					},
+					
 					codepen: true,
 					aparat: {
 						regex: /^(?:http[s]?:\/\/)?(?:www.)?aparat\.com\/v\/([^\/\?\&]+)\/?$/,
